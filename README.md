@@ -6,3 +6,25 @@ Driving Intelligence is a Flask-based concept prototype of a Genesis-dedicated d
 - [Full project documentation (Korean)](driving_intelligence/README.md) — features, setup and limitations.
 
 This is an independent concept prototype, not an official Genesis or Hyundai application.
+
+## Quick start (macOS / Linux)
+
+From a local clone of this repository, run:
+
+```bash
+cd driving_intelligence
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python run.py
+```
+
+Open http://127.0.0.1:5000 in your browser. This starts the local development server for the prototype, not a production or in-vehicle deployment.
+
+To run the test suite from the same directory:
+
+```bash
+python -m pytest -q
+```
+
+For a server-free preview, open [the standalone HUD simulator](driving_intelligence/standalone/genesis_hud_simulator.html) from your local clone in a browser.
